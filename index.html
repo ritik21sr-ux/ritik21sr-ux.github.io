@@ -51,6 +51,14 @@
   .job span { color:var(--muted); font-size:14px; }
   footer { padding:30px 0 40px; color:var(--muted); font-size:13.5px; }
   @media (max-width: 760px) { .card, .grid2 { grid-template-columns:1fr; } .card img, .close-box { border-right:none; border-bottom:1px solid var(--line); } .hero h1 { font-size:28px; } }
+
+  .automation-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .automation-card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; }
+  .automation-card h3 { margin:0 0 8px; font-size:18px; }
+  .automation-card p { color:var(--muted); margin:0 0 12px; font-size:14px; }
+  .automation-card .links { gap:12px; flex-wrap:wrap; }
+  @media (max-width:760px) { .automation-grid { grid-template-columns:1fr; } }
+
 </style>
 </head>
 <body>
@@ -58,7 +66,7 @@
   <div class="wrap hero">
     <h1>Ritik Srivastava</h1>
     <div class="role">Financial Analyst | FP&amp;A | Power BI | Excel Automation</div>
-    <p>MBA Finance professional with 2+ years in FP&amp;A support, financial reporting and accounting operations. Experienced in budget vs actual (BvA) variance analysis, monthly MIS, GL and balance sheet reconciliation, and month-end close. I build Power BI dashboards with DAX and automate recurring reporting using Excel, Power Query and Python.</p>
+    <p>MBA Finance professional with 2.5+ years in FP&amp;A support, financial reporting and accounting operations. Experienced in budget vs actual (BvA) variance analysis, monthly MIS, GL and balance sheet reconciliation, and month-end close. I build Power BI dashboards with DAX and automate recurring reporting using Excel, Power Query and Python.</p>
     <div class="facts">
       <span class="fact good">Immediate joiner (within 7 days)</span>
       <span class="fact">Open to remote, hybrid and relocation across India</span>
@@ -183,6 +191,33 @@
 
   </div>
 </section>
+
+
+<section>
+  <h2>Finance Automation &amp; Analytics Projects</h2>
+  <p class="sub">Three new end-to-end portfolio cases using a fictional company and synthetic records. The automation agent is advisory-only: no automatic journal posting, payment release, bank connection or ERP write-back.</p>
+  <div class="automation-grid">
+    <article class="automation-card">
+      <h3>08 · Finance Operations Automation Agent</h3>
+      <p>Exact bank-to-GL matching, duplicate AP payment detection, human-review queue, deterministic controls and optional LLM advisory notes.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Excel</span><span class="tag">AI Agent</span><span class="tag">Power BI / DAX</span></div>
+      <div class="links"><a href="https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/tree/main/projects/08-finance-ops-agent">Project guide &amp; code</a><a href="https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/blob/main/projects/08-finance-ops-agent/finance_ops_agent.py">Agent source</a></div>
+    </article>
+    <article class="automation-card">
+      <h3>09 · Driver-Based FP&amp;A Forecast</h3>
+      <p>24 months across three fictional regions: budget-vs-actual revenue, gross profit, operating expenses, contribution and driver-led outlook.</p>
+      <div class="tags"><span class="tag">Excel</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI / DAX</span></div>
+      <div class="links"><a href="https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/tree/main/projects/09-driver-based-fpa-forecast">Project guide &amp; code</a><a href="https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/blob/main/projects/09-driver-based-fpa-forecast/fpa_model.py">Python model</a></div>
+    </article>
+    <article class="automation-card">
+      <h3>10 · Working Capital Control Tower</h3>
+      <p>AR/AP, inventory at lower of cost and NRV, DSO/DPO/DIO, cash conversion cycle and 13-week liquidity forecast.</p>
+      <div class="tags"><span class="tag">Excel</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI / DAX</span></div>
+      <div class="links"><a href="https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/tree/main/projects/10-working-capital-control-tower">Project guide &amp; code</a><a href="https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/blob/main/projects/10-working-capital-control-tower/working_capital.py">Python model</a></div>
+    </article>
+  </div>
+</section>
+
 
 <section>
   <div class="grid2">
